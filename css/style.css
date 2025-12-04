@@ -1,0 +1,155 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.hide {
+  display: none !important;
+}
+
+/* Container geral */
+.container {
+  background: #fff;
+  width: 380px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Título */
+h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* Inputs */
+.form-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form-control input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: border-color 0.2s;
+}
+
+.form-control input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Botões */
+button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#calc-btn {
+  background: #007bff;
+  color: #fff;
+}
+
+#calc-btn:hover {
+  background: #005fcc;
+}
+
+.clear-btn {
+  background: #ddd;
+  color: #333;
+}
+
+.clear-btn:hover {
+  background: #c5c5c5;
+}
+
+/* Resultados */
+#result-container {
+  margin-top: 30px;
+}
+
+#result-container p {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+#result-container span {
+  font-weight: bold;
+}
+
+/* Tabela */
+#imc-table {
+  background: #fafafa;
+  border: 1px solid #eee;
+  padding: 20px;
+  margin-top: 25px;
+  border-radius: 10px;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  margin-bottom: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.table-data {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+.table-data:last-child {
+  border-bottom: none;
+}
+
+#back-btn {
+  width: 100%;
+  margin-top: 20px;
+  background: #444;
+  color: #fff;
+}
+
+#back-btn:hover {
+  background: #222;
+}
+
+.low {
+  color: #e67e22; 
+}
+
+.good {
+  color: #2ecc71; 
+}
+
+.medium {
+  color: #f1c40f; 
+}
+
+.high {
+  color: #e74c3c; 
+}
